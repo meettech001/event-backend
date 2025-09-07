@@ -1,0 +1,40 @@
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Build output
+/build/
+/bin/
+/dist/
+
+# Go workspace file
+go.work
+
+# Vendor directory (if using vendoring; not needed if you commit it)
+vendor/
+
+# IDEs and editors
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Configs / Secrets (optional)
+.env
+*.env
+
+# Coverage/test files
+*.cover
+coverage.out
